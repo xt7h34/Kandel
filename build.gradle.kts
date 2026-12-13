@@ -18,7 +18,7 @@ android {
         applicationId = "com.kandel.browser"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
+        versionCode = 2
         versionName = "0.1"
         // Where the Kandel engine runs: one line in kandel-url.txt. It can also be changed inside the app.
         val serverUrl = File(rootDir, "kandel-url.txt").takeIf { it.exists() }
